@@ -1,0 +1,3 @@
+4440dd33dbade6bb97c4cfb6b3493bbf8be2c91a05c1f058e84b80d75dd69302  market.py
+3e241b5c624479e626793d03337b5930e1d709a0fce3de520c639b5ee1ff9035  main-test/rules.md
+77e292a7ed5e89fe2b6b77b87fc9e6dbdca1bf74de7c246710ff5fb39439eaca  first-test/rules.md
